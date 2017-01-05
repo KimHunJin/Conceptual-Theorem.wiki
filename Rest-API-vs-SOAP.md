@@ -49,14 +49,13 @@ REST 원리를 따르는 시스템
 HTTP의 기본 메서드 GET/PUT/POST/DELETE만으로 접근
 
 CRUD
-***
-CREATE  POST      : 생성
 
-READ   : GET      : 조회
-
-UPDATE : PUT      : 수정
-
-DELETE : DELTETE  : 삭제
+CRUD | METHOD | DEFINE
+-----|--------|--------
+CREATE | POST | 생성
+READ | GET | 조회
+UPDATE | PUT | 수정
+DELETE | DELTETE | 삭제
 
 ###ROA (Resource Oriented Architecture ; 자원 기반 아키텍쳐)
 Resource란 이미지, 음악, 검색 등 웹에서 다른 이들과 공유하고자 개방된 모든 자원을 의미.
