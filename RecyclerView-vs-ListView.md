@@ -30,7 +30,7 @@ ListView에서 제공하던 HeaderView와 FooterView를 더이상 제공하지 �
 
 Adapter에서 ViewType를 통해 Header와 Footer를 제어할 수 있음.
 
-#출처
+##출처
 http://www.kmshack.kr/2014/12/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-listview%EC%97%90%EC%84%9C-recyclerview%EB%A1%9C-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%ED%95%98%EA%B8%B0/
 
 http://www.kmshack.kr/2014/10/android-recyclerview/
