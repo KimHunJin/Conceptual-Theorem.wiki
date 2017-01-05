@@ -50,7 +50,7 @@ HTTP의 기본 메서드 GET/PUT/POST/DELETE만으로 접근
 
 CRUD
 
-CREATE : POST     : 생성
+CREATE > POST     : 생성
 
 READ   : GET      : 조회
 
