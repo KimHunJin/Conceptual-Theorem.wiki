@@ -49,8 +49,8 @@ REST 원리를 따르는 시스템
 HTTP의 기본 메서드 GET/PUT/POST/DELETE만으로 접근
 
 CRUD
-
-CREATE > POST     : 생성
+***
+CREATE  POST      : 생성
 
 READ   : GET      : 조회
 
