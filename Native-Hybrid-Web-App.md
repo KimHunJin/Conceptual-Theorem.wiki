@@ -122,7 +122,7 @@ PhoneGap은 다음 그림과 같이 웹뷰를 포함하는 네이티브 앱 구�
 
 [그림  : PhoneGap 구조]
 
-![폰 플러그인 기능 확장](http://223.222.25.16:10080/git_image/phone_plugin.png)  
+![폰 플러그인 기능 확장](http://223.222.25.16:10080/git_image/phone%20plugin.png)
 
 [그림  : Phone Plugin 기능 확장]
 
