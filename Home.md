@@ -5,3 +5,6 @@
 
 # Server
 1. [Rest API vs SOAP](https://github.com/KimHunJin/Conceptual-Theorem/wiki/Rest-API-vs-SOAP)
+
+# Concept
+1. [Native & Hybrid & Web App](https://github.com/KimHunJin/Conceptual-Theorem/wiki/Native-Hybrid-Web-App)
