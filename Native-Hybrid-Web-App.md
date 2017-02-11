@@ -118,7 +118,7 @@ PhoneGap은 코드를 Apache Software Foundation에 기부했다. Apache Callbac
 
 
 PhoneGap은 다음 그림과 같이 웹뷰를 포함하는 네이티브 앱 구조이다. PhoneGap에는 장치 제어를 위한 JavaScript API가 있는데 이 API는 네이티브 앱에서 사용할 수 있는 카메라, GPS 등을 사용하게 해준다.
-![폰갭 구조](http://223.222.25.16:10080/git_image/phonegap_system.png)
+![폰갭 구조](http://223.222.25.16:10080/git_image/phonegap system.png)
 
 [그림  : PhoneGap 구조]
 
