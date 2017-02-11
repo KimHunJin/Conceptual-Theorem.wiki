@@ -34,7 +34,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 간단한 예로 네이버 모바일 사이트가 있다.
 (http://m.naver.com)
 
-![Mobile Web App](http://223.222.25.16:10080/git_image/mobile_web_app.PNG)
+![Mobile Web App](http://223.222.25.16:10080/git_image/mobile web app.PNG)
 [그림  : Mobie Web App]
 
 
@@ -43,7 +43,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 개발은 웹 앱처럼 HTML을 사용하여 빠르게 만들 수 있으면서 네이티브 앱처럼 스마트폰의 기능을 사용할 수 있다. 웹과 앱은 Web View를 활용하여 연결한다.
 여러 플랫폼에서 사용 가능하므로 개발 비용이 감소하지만, 별도의 하이브리드 앱 프레임워크가 필요하다.
 
-![Hybrid App](http://223.222.25.16:10080/git_image/hybrid_app.jpg)
+![Hybrid App](http://223.222.25.16:10080/git_image/hybrid app.jpg)
 [그림  : Hybrid App]
 
 
