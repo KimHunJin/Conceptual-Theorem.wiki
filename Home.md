@@ -9,3 +9,4 @@
 # Concept
 1. [Native & Hybrid & Web App](https://github.com/KimHunJin/Conceptual-Theorem/wiki/Native-Hybrid-Web-App)
 2. [Session vs Cookie](https://github.com/KimHunJin/Conceptual-Theorem/wiki/Session-vs-Cookie)
+3. [JVM](https://github.com/KimHunJin/Conceptual-Theorem/wiki/JVM)
