@@ -7,3 +7,5 @@
 Severless 구조를 따르고 전형적으로 microsofe azure에 사용된다.
 
 구글에서 제공하는 Firebase 또한 Serverless이다.
+
+## 출처 : [위키](https://en.wikipedia.org/wiki/Function_as_a_Service)
