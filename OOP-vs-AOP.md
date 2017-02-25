@@ -45,6 +45,6 @@
 
 ## 출처
 
-![egovframe](https://www.egovframe.go.kr/wiki/doku.php?id=egovframework:rte2:fdl:aop)
+[AOP](https://www.egovframe.go.kr/wiki/doku.php?id=egovframework:rte2:fdl:aop)
 
-![](http://mukang.blogspot.kr/2010/08/blog-post_6089.html)
+[OOP](http://mukang.blogspot.kr/2010/08/blog-post_6089.html)
