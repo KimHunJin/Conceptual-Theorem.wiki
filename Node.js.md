@@ -1,6 +1,6 @@
 SPOF (Single Point of Failure) : 문제가 하나 생기면 고장난다.
 
-##특징
+## 특징
 
 쓰레드를 하나 사용하는 비동기 방식의 스크립트 언어
 
@@ -10,3 +10,4 @@ SPOF (Single Point of Failure) : 문제가 하나 생기면 고장난다.
 
 크루져
 
+(http://nodejs.org/api)
