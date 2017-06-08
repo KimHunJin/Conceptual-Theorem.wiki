@@ -13,7 +13,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 
 [그림  : HTML5와 CSS3] 
 
-![팀 버너스](http://117.123.102.30/git_image/팀버너스.jpg)   
+![팀 버너스](http://117.123.102.30:10080/git_image/팀버너스.jpg)   
 
 [그림  : 팀 버너스]
 
