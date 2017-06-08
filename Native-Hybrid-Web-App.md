@@ -9,11 +9,11 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 
 보통 HTML5와 CSS3를 이용하여 웹을 구성한다.
 
-![HTML5와 CSS3](http://223.222.25.16:10080/git_image/html.jpg)
+![HTML5와 CSS3](http://117.123.102.30:10080/git_image/html.jpg)
 
 [그림  : HTML5와 CSS3] 
 
-![팀 버너스](http://223.222.25.16:10080/git_image/팀버너스.jpg)   
+![팀 버너스](http://117.123.102.30/git_image/팀버너스.jpg)   
 
 [그림  : 팀 버너스]
 
@@ -25,7 +25,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 개발 비용과 시간이 많이 들지만 모든 방식 중 최상의 사용자 환경을 제공한다.
 모바일 기기에 최적화된 언어로 개발이 가능하며, 스마트폰에 있는 모든 기능을 활용하 수 있다.
 실행속도 또한 매우 빠르고 안정적이며, 2D 및 3D 게임이나 증강현실, 가상현실 같은 앱을 개발할 수 있다. 하지만 특정 플랫폼에서만 동작하므로 업데이트가 느리다는 단점이 있다.
-![Native App](http://223.222.25.16:10080/git_image/native app.jpg)
+![Native App](http://117.123.102.30:10080/git_image/native app.jpg)
 
 [그림  : Native App] 
  
@@ -37,7 +37,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 간단한 예로 네이버 모바일 사이트가 있다.
 (http://m.naver.com)
 
-![Mobile Web App](http://223.222.25.16:10080/git_image/mobile web app.PNG)
+![Mobile Web App](http://117.123.102.30:10080/git_image/mobile web app.PNG)
 
 [그림  : Mobie Web App]
 
@@ -47,12 +47,12 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 개발은 웹 앱처럼 HTML을 사용하여 빠르게 만들 수 있으면서 네이티브 앱처럼 스마트폰의 기능을 사용할 수 있다. 웹과 앱은 Web View를 활용하여 연결한다.
 여러 플랫폼에서 사용 가능하므로 개발 비용이 감소하지만, 별도의 하이브리드 앱 프레임워크가 필요하다.
 
-![Hybrid App](http://223.222.25.16:10080/git_image/hybrid app.jpg)
+![Hybrid App](http://117.123.102.30:10080/git_image/hybrid app.jpg)
 
 [그림  : Hybrid App]
 
 
-![네이티브 앱, 웹 앱, 하이브리드 앱 비교](http://223.222.25.16:10080/git_image/compare.jpg)
+![네이티브 앱, 웹 앱, 하이브리드 앱 비교](http://117.123.102.30:10080/git_image/compare.jpg)
 
 [그림  : 네이티브 앱, 웹 앱, 하이브리드 앱 비교]
 
@@ -112,17 +112,17 @@ PhoneGap vs. Apache Cordova
 각각의 다른 플랫폼의 애플리케이션을 제작하기 위해서는 기본적으로 다른 프레임워크와 개발언어가 요구된다. PhoneGap은 이러한 문제를 해결하여 웹 표준 기반으로 웹과 모바일 장치의 연결 다리를 놓았다.
 PhoneGap은 수백만 시간의 다운로드와 수백 수천명의 개발자들에 의해 사용되었다. 수천가지의 앱들이 PhoneGap을 통해 제작이 되었고, 모바일 앱 스토어와 디렉터리에서 사용가능하게 되었다.
 PhoneGap은 코드를 Apache Software Foundation에 기부했다. Apache Callback으로 불리다 Apache Cordova로 이름이 바뀌었다.
-![폰갭 제작 과정](http://223.222.25.16:10080/git_image/phonegap.png)
+![폰갭 제작 과정](http://117.123.102.30/git_image/phonegap.png)
 
 [그림  PhoneGap 앱 제작 과정]
 
 
 PhoneGap은 다음 그림과 같이 웹뷰를 포함하는 네이티브 앱 구조이다. PhoneGap에는 장치 제어를 위한 JavaScript API가 있는데 이 API는 네이티브 앱에서 사용할 수 있는 카메라, GPS 등을 사용하게 해준다.
-![폰갭 구조](http://223.222.25.16:10080/git_image/phonegap system.png)
+![폰갭 구조](http://117.123.102.30:10080/git_image/phonegap system.png)
 
 [그림  : PhoneGap 구조]
 
-![폰 플러그인 기능 확장](http://223.222.25.16:10080/git_image/phone%20plugin.png)
+![폰 플러그인 기능 확장](http://117.123.102.30:10080/git_image/phone%20plugin.png)
 
 [그림  : Phone Plugin 기능 확장]
 
@@ -139,11 +139,11 @@ HTML, CSS, Javascript만 다룰 줄 알면 Swift, Java 등 언어를 알지 못�
 이러한 것들이 하이브리드 앱에서 가질 수 있는 가장 큰 장점이자 단점이 아닐까 싶었다.
 앞에서 설명 했던 모든 하이브리드앱 프레임워크들은 오픈소스였다. 그 말은 개발자 자신이 직접 필요로 하거나 불편한 부분들을 개선시키며 오픈소스에 기여할 수 있다는 것이다. 아직까지 직접적으로 기여를 해보지는 못했으나 영어를 열심히 배워서 오픈소스에 기여를 해보는 것도 좋은 경험일거라고 생각한다.
 
-![아이오닉](http://223.222.25.16:10080/git_image/ionic.png)
+![아이오닉](http://117.123.102.30:10080/git_image/ionic.png)
 
 [그림  : ionic 로고]
  
-![오픈소스](http://223.222.25.16:10080/git_image/opensource.png)
+![오픈소스](http://117.123.102.30:10080/git_image/opensource.png)
 
 [그림  : open source 로고]
 
