@@ -5,7 +5,7 @@
 인터프리터나 JIT 컴파일 방식으로 다른 컴퓨터 위에서 바이트코드를 실행할 수 있도록 구현
 제임스 고슬링이 설계
 
-![JVM SE7 아키텍쳐](http://223.222.25.16:10080/git_image/JVMspec7.png)
+![JVM SE7 아키텍쳐](http://117.123.102.30:10080/git_image/JVMspec7.png)
 
 ## JVM 특성
 
