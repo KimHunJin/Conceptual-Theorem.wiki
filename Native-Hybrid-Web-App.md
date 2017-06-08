@@ -25,7 +25,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 개발 비용과 시간이 많이 들지만 모든 방식 중 최상의 사용자 환경을 제공한다.
 모바일 기기에 최적화된 언어로 개발이 가능하며, 스마트폰에 있는 모든 기능을 활용하 수 있다.
 실행속도 또한 매우 빠르고 안정적이며, 2D 및 3D 게임이나 증강현실, 가상현실 같은 앱을 개발할 수 있다. 하지만 특정 플랫폼에서만 동작하므로 업데이트가 느리다는 단점이 있다.
-![Native App](http://117.123.102.30:10080/git_image/native app.jpg)
+![Native App](http://117.123.102.30:10080/git_image/native%20app.jpg)
 
 [그림  : Native App] 
  
@@ -37,7 +37,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 간단한 예로 네이버 모바일 사이트가 있다.
 (http://m.naver.com)
 
-![Mobile Web App](http://117.123.102.30:10080/git_image/mobile web app.PNG)
+![Mobile Web App](http://117.123.102.30:10080/git_image/mobile%20web%20app.PNG)
 
 [그림  : Mobie Web App]
 
@@ -47,7 +47,7 @@ HTML은 HyperText Markup Language로 링크를 타고 다른 페이지로 넘어
 개발은 웹 앱처럼 HTML을 사용하여 빠르게 만들 수 있으면서 네이티브 앱처럼 스마트폰의 기능을 사용할 수 있다. 웹과 앱은 Web View를 활용하여 연결한다.
 여러 플랫폼에서 사용 가능하므로 개발 비용이 감소하지만, 별도의 하이브리드 앱 프레임워크가 필요하다.
 
-![Hybrid App](http://117.123.102.30:10080/git_image/hybrid app.jpg)
+![Hybrid App](http://117.123.102.30:10080/git_image/hybrid%20app.jpg)
 
 [그림  : Hybrid App]
 
@@ -118,7 +118,7 @@ PhoneGap은 코드를 Apache Software Foundation에 기부했다. Apache Callbac
 
 
 PhoneGap은 다음 그림과 같이 웹뷰를 포함하는 네이티브 앱 구조이다. PhoneGap에는 장치 제어를 위한 JavaScript API가 있는데 이 API는 네이티브 앱에서 사용할 수 있는 카메라, GPS 등을 사용하게 해준다.
-![폰갭 구조](http://117.123.102.30:10080/git_image/phonegap system.png)
+![폰갭 구조](http://117.123.102.30:10080/git_image/phonegap%20system.png)
 
 [그림  : PhoneGap 구조]
 
